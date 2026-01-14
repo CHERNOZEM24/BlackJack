@@ -32,13 +32,14 @@ namespace BlackjackGame.Models
             Rank = rank;
         }
 
-        private int GetValue()
+        public int GetValue()
         {
             if (Rank >= Rank.Two && Rank <= Rank.Ten)
                 return (int)Rank;
-            if (Rank >= Rank.Jack && Rank <= Rank.King)
+            else if (Rank >= Rank.Jack && Rank <= Rank.King)
                 return 10;
-            return 11;
+            else
+                return 11;
         }
 
         public override string ToString()
